@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-evans",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "private": false,
   "description": "Evans ExportedData XML reader, preview, importer, and writer plugin for The Free Pedigree Project (ships hidden on MODULE_KEEP_OFF until proven on a real export).",
   "license": "AGPL-3.0-or-later",
@@ -25,7 +25,11 @@
       "types": "./dist/pluginManifest.d.ts",
       "import": "./dist/pluginManifest.js"
     },
-    "./source/*": "./src/plugin/*"
+    "./source/*": "./src/plugin/*",
+    "./evansXml": {
+      "types": "./src/plugin/src/domain/importers/evans/evansXml.ts",
+      "import": "./src/plugin/src/domain/importers/evans/evansXml.ts"
+    }
   },
   "files": [
     "dist",
